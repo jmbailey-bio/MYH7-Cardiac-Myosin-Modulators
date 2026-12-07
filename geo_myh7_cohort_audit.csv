@@ -1,0 +1,6 @@
+cohort,center,platform,n_case,n_ctrl,in_indep_meta,note
+GSE36961,Mayo Clinic,Illumina HT-12 v3 (GPL15389),106,39,False,"86 normalized specimen IDs overlap GSE249925 (median paired gene r=0.3834, log2FC r=0.9077); excluded from meta-pooling"
+GSE249925,Mayo Clinic (PMID 39255898),Illumina RNA-seq (GPL24676),97,23,True,Primary Mayo RNA-seq; 16 HCM & 18 Ctrl unique vs GSE36961
+GSE180313,Stanford University (PMID 34672721 / PMC8608736),Illumina RNA-seq (GPL24676),13,7,True,Independently deposited Stanford human HCM septal myectomy vs non-failing donor RNA-seq
+GSE141910_HCM,MAGNet Consortium (PMID 32529949),Illumina RNA-seq (GPL16791),28,161,True,Independently deposited MAGNet LV HCM vs non-failing donor RNA-seq
+GSE141910_DCM,MAGNet Consortium (PMID 32529949),Illumina RNA-seq (GPL16791),161,161,False,Disease-specificity comparator: human DCM vs non-failing donor (total 635 specimen observations across 4 cohorts; 549 after removing 86 Mayo microarray repeats)

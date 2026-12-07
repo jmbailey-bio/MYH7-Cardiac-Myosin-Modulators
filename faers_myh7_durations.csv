@@ -1,0 +1,21 @@
+drug,event_subset,duration_metric,n_with_dates,n_total_subset,dated_pct,median_days,iqr_q25_days,iqr_q75_days,label_string
+MAVACAMTEN_CAMZYOS,ALL_REPORTS,start_to_stop_days,242,6050,4.0,54.0,21.0,174.0,median start-to-stop duration 54.0 d (IQR 21.0-174.0; n = 242/6050 with dates)
+MAVACAMTEN_CAMZYOS,ALL_REPORTS,start_to_first_fda_receipt_days,1426,6050,23.6,100.0,35.0,301.0,median start-to-first-FDA-receipt duration 100.0 d (IQR 35.0-301.0; n = 1426/6050 with dates)
+MAVACAMTEN_CAMZYOS,PURE_LVEF_DECREASED,start_to_stop_days,37,224,16.5,92.0,55.0,261.0,median start-to-stop duration 92.0 d (IQR 55.0-261.0; n = 37/224 with dates)
+MAVACAMTEN_CAMZYOS,PURE_LVEF_DECREASED,start_to_first_fda_receipt_days,67,224,29.9,139.0,65.5,362.0,median start-to-first-FDA-receipt duration 139.0 d (IQR 65.5-362.0; n = 67/224 with dates)
+MAVACAMTEN_CAMZYOS,COMP_SYSTOLIC_DYSFUNCTION_HF,start_to_stop_days,77,426,18.1,112.0,48.0,199.0,median start-to-stop duration 112.0 d (IQR 48.0-199.0; n = 77/426 with dates)
+MAVACAMTEN_CAMZYOS,COMP_SYSTOLIC_DYSFUNCTION_HF,start_to_first_fda_receipt_days,145,426,34.0,176.0,66.0,442.0,median start-to-first-FDA-receipt duration 176.0 d (IQR 66.0-442.0; n = 145/426 with dates)
+MAVACAMTEN_CAMZYOS,PURE_ATRIAL_FIBRILLATION,start_to_stop_days,35,370,9.5,70.0,38.5,162.5,median start-to-stop duration 70.0 d (IQR 38.5-162.5; n = 35/370 with dates)
+MAVACAMTEN_CAMZYOS,PURE_ATRIAL_FIBRILLATION,start_to_first_fda_receipt_days,138,370,37.3,125.5,65.0,360.5,median start-to-first-FDA-receipt duration 125.5 d (IQR 65.0-360.5; n = 138/370 with dates)
+MAVACAMTEN_CAMZYOS,COMP_HYPERTENSION_BP_ELEVATION,start_to_stop_days,7,227,3.1,32.0,15.5,51.0,median start-to-stop duration 32.0 d (IQR 15.5-51.0; n = 7/227 with dates)
+MAVACAMTEN_CAMZYOS,COMP_HYPERTENSION_BP_ELEVATION,start_to_first_fda_receipt_days,71,227,31.3,90.0,39.0,248.0,median start-to-first-FDA-receipt duration 90.0 d (IQR 39.0-248.0; n = 71/227 with dates)
+AFICAMTEN_MYQORZO,ALL_REPORTS,start_to_stop_days,3,497,0.6,7.0,5.0,27.0,median start-to-stop duration 7.0 d (IQR 5.0-27.0; n = 3/497 with dates)
+AFICAMTEN_MYQORZO,ALL_REPORTS,start_to_first_fda_receipt_days,11,497,2.2,24.0,21.0,55.0,median start-to-first-FDA-receipt duration 24.0 d (IQR 21.0-55.0; n = 11/497 with dates)
+AFICAMTEN_MYQORZO,PURE_LVEF_DECREASED,start_to_stop_days,0,9,0.0,,,,n = 0/9 with dates
+AFICAMTEN_MYQORZO,PURE_LVEF_DECREASED,start_to_first_fda_receipt_days,1,9,11.1,21.0,21.0,21.0,median start-to-first-FDA-receipt duration 21.0 d (IQR 21.0-21.0; n = 1/9 with dates)
+AFICAMTEN_MYQORZO,COMP_SYSTOLIC_DYSFUNCTION_HF,start_to_stop_days,0,23,0.0,,,,n = 0/23 with dates
+AFICAMTEN_MYQORZO,COMP_SYSTOLIC_DYSFUNCTION_HF,start_to_first_fda_receipt_days,1,23,4.3,21.0,21.0,21.0,median start-to-first-FDA-receipt duration 21.0 d (IQR 21.0-21.0; n = 1/23 with dates)
+AFICAMTEN_MYQORZO,PURE_ATRIAL_FIBRILLATION,start_to_stop_days,0,17,0.0,,,,n = 0/17 with dates
+AFICAMTEN_MYQORZO,PURE_ATRIAL_FIBRILLATION,start_to_first_fda_receipt_days,0,17,0.0,,,,n = 0/17 with dates
+AFICAMTEN_MYQORZO,COMP_HYPERTENSION_BP_ELEVATION,start_to_stop_days,1,43,2.3,3.0,3.0,3.0,median start-to-stop duration 3.0 d (IQR 3.0-3.0; n = 1/43 with dates)
+AFICAMTEN_MYQORZO,COMP_HYPERTENSION_BP_ELEVATION,start_to_first_fda_receipt_days,1,43,2.3,7.0,7.0,7.0,median start-to-first-FDA-receipt duration 7.0 d (IQR 7.0-7.0; n = 1/43 with dates)

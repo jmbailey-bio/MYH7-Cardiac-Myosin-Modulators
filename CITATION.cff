@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software, data, or preprint, please cite it as below."
+title: "Orthogonal Allosteric Pockets, Confounding-Controlled OpenFDA Pharmacovigilance, and Structure-Guided Analog Design for Human Beta-Cardiac Myosin (MYH7) Modulators"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+date-released: "2026-12-06"
+version: "1.0.0"
+doi: "10.5281/zenodo.24915020"
+license: "MIT"
+repository-code: "https://github.com/jmbailey-bio/MYH7-Cardiac-Myosin-Modulators"
+keywords:
+  - MYH7
+  - cardiac myosin
+  - hypertrophic cardiomyopathy
+  - dilated cardiomyopathy
+  - mavacamten
+  - aficamten
+  - omecamtiv mecarbil
+  - interacting-heads motif
+  - OpenFDA FAERS
+  - Shrake-Rupley SASA
+  - RDKit
