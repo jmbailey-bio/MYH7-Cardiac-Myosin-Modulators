@@ -1,5 +1,7 @@
 # MYH7 Cardiac Myosin Modulators
 
+Not yet passed internal AI review.
+
 **Orthogonal Allosteric Pockets, Confounding-Controlled OpenFDA Pharmacovigilance, and Structure-Guided Analog Design for Human β-Cardiac Myosin (`MYH7`) Modulators**
 
 - **Author:** Jacob M. Bailey (`Independent Researcher`) · ORCID: [0009-0000-6433-5772](https://orcid.org/0009-0000-6433-5772)
